@@ -9,8 +9,7 @@
 	"license": "MIT",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/Cyber3x/pi-roam-plugins.git",
-		"directory": "steady-sidebar"
+		"url": "git+https://github.com/Cyber3x/pi-roam-steady-sidebar.git"
 	},
 	"type": "module",
 	"files": [
