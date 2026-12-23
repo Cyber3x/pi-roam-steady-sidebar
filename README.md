@@ -9,13 +9,17 @@ There is nothing to set. Turn the plugin off to get Pi Roam's order back.
 
 ## Install
 
-Coming soon to npm. Once it is published:
+In **Plugins → Add plugin**, paste the following source, review it and install:
 
-```sh
-pi-roam plugin install npm:pi-roam-steady-sidebar
+```text
+git:github.com/Cyber3x/pi-roam-steady-sidebar@main
 ```
 
-Or **Add plugin** on the Plugins page, with `npm:pi-roam-steady-sidebar`. Needs Pi Roam 1.10 or newer.
+It works as soon as it is on.
+
+- **Requirements:** Pi Roam 1.10 or later in the 1.x series.
+- **Updates:** `@main` follows the branch when you update the plugin. To stay on one version, replace `@main` with a
+  commit. Install only sources you trust: plugin code runs on the server.
 
 ## Good to know
 
